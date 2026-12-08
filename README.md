@@ -10,7 +10,7 @@
    ```bash
    # 如果 ~/.config/zed 已存在（Zed 启动过），先备份
    [ -d ~/.config/zed ] && mv ~/.config/zed ~/.config/zed.bak-$(date +%Y%m%d)
-   git clone git@github.com:percykuang/zed-config.git ~/.config/zed
+   git clone ssh://git@ssh.github.com:443/percykuang/zed-config.git ~/.config/zed
    ```
 
 3. 打开 Zed：`settings.json` 里的 `auto_install_extensions` 会自动安装扩展。
