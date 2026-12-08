@@ -1,0 +1,77 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "diff_view_style": "unified",
+  // 新电脑上启动 Zed 时自动安装这些扩展
+  "auto_install_extensions": {
+    "dockerfile": true,
+    "emmet": true,
+    "env": true,
+    "github-actions": true,
+    "html": true,
+    "material-icon-theme": true,
+    "one-dark-pro": true,
+    "oxc": true,
+    "toml": true
+  },
+  "icon_theme": "Material Icon Theme",
+  "cli_default_open_behavior": "existing_window",
+  "agent_servers": {
+    "claude-acp": {
+      "type": "registry"
+    }
+  },
+  "base_keymap": "VSCode",
+  // 界面字号：影响文件树、标签页、面板等（代码字号见 buffer_font_size）
+  "ui_font_size": 18,
+  // 界面字体：用 macOS 系统字体（SF Pro，中文自动用苹方），和 VS Code 界面一致
+  "ui_font_family": ".SystemUIFont",
+  "buffer_font_size": 15,
+  // 与 VS Code / Ghostty 一致：Input 为主，图标和中文回退
+  "buffer_font_family": "Input",
+  "buffer_font_fallbacks": ["SauceCodePro Nerd Font", "Hiragino Sans GB"],
+  // 与 VS Code 一致：行高 1.5、显示右侧缩略图
+  "buffer_line_height": { "custom": 1.5 },
+  "minimap": { "show": "always" },
+  "tab_size": 2,
+  // 离开 Zed 窗口时自动保存，减少和 Claude Code 同时改文件的冲突
+  "autosave": "on_focus_change",
+  // 隐藏用不上的状态栏按钮：多人协作、调试
+  "collaboration_panel": { "button": false },
+  "debugger": { "button": false },
+  // 不用 Zed 自带的 AI 补全和账号：关掉补全、隐藏状态栏 Z 图标和右上角 Sign In
+  "show_edit_predictions": false,
+  "edit_predictions": { "button": false },
+  "title_bar": { "show_sign_in": false },
+  // Claude Code 删除文件后，自动关闭对应标签页
+  "close_on_file_delete": true,
+  // 报错和警告直接显示在行尾（类似 VS Code 的 Error Lens）
+  "diagnostics": { "inline": { "enabled": true } },
+  // 标签页显示文件图标和 git 状态颜色，和 VS Code 一致
+  "tabs": { "file_icons": true, "git_status": true },
+  // 与 Rex 一致：光标不闪烁
+  "cursor_blink": false,
+  // VS Code 式布局：文件、Git、大纲在左，AI 在右，终端在下
+  // auto_fold_dirs: 不把单子目录合并成 packages / shared 这种一行
+  // folder_indicator: 文件夹前显示 ▸ 箭头 + 图标，和 VS Code 一样有层次
+  "project_panel": { "dock": "left", "auto_fold_dirs": false, "folder_indicator": "both", "hide_root": true },
+  "git_panel": { "dock": "left" },
+  "outline_panel": { "dock": "left" },
+  "terminal": { "dock": "bottom" },
+  "agent": {
+    "dock": "right",
+    // auto_open: 打开新项目时不自动弹出右侧对话列表
+    "threads_sidebar": { "position": "right", "auto_open": false }
+  },
+  "theme": {
+    "mode": "system",
+    "light": "One Dark Pro",
+    "dark": "One Dark Pro",
+  },
+}
